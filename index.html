@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Local Merchant Previews</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #111519; color: #F5F2EB; padding: 3rem 1.5rem; }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    h1 { font-family: Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 0.5rem; }
+    .sub { color: rgba(245,242,235,0.72); margin: 0 0 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .card { display: block; padding: 1.35rem; background: #1A2026; border: 1px solid rgba(245,242,235,0.16); border-radius: 6px; color: inherit; text-decoration: none; }
+    .card:hover { border-color: #D45B24; }
+    .tag { font-family: ui-monospace, monospace; font-size: 0.72rem; color: #E58B5A; letter-spacing: 0.08em; }
+    .card h2 { margin: 0.45rem 0 0.35rem; font-size: 1.15rem; }
+    .card p { margin: 0; font-size: 0.88rem; color: rgba(245,242,235,0.7); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Local Trade Preview Bundle</h1>
+    <p class="sub">Single-repository multi-directory static previews across 5 trade templates.</p>
+    <div class="grid">
+      <a class="card" href="./pipe-and-peak-plumbing/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Pipe and Peak Plumbing</h2>
+        <p>Arlington, TX · junk_subdomain</p>
+      </a>
+      <a class="card" href="./a2z-mobile-mechanics-sydney/">
+        <span class="tag">AUTO · AU</span>
+        <h2>A2Z Mobile Mechanics</h2>
+        <p>Sydney, NSW · junk_subdomain</p>
+      </a>
+      <a class="card" href="./murraylands-mobile-mechanical-sa/">
+        <span class="tag">AUTO · AU</span>
+        <h2>Murraylands Mobile Mechanical</h2>
+        <p>Murray Bridge, SA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./shine-n-go-car-wash-and-wheel-repair-sydney/">
+        <span class="tag">AUTO · AU</span>
+        <h2>Shine N Go Car Wash and Wheel Repair</h2>
+        <p>Sydney, New South Wales · missing</p>
+      </a>
+      <a class="card" href="./alert-cleaning-and-maintenance-pty-ltd-adelaide/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Alert Cleaning and Maintenance Pty Ltd</h2>
+        <p>Adelaide, SA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./drymaster-carpet-cleaning-sydney/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Drymaster Carpet Cleaning</h2>
+        <p>Sydney, NSW · junk_subdomain</p>
+      </a>
+      <a class="card" href="./vpro-cleaning-sydney/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>VPRO Cleaning</h2>
+        <p>Sydney, NSW · junk_subdomain</p>
+      </a>
+      <a class="card" href="./dj-lawrence-electrical-contractors-perth/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>DJ Lawrence Electrical Contractors</h2>
+        <p>Perth, WA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./electrical-bros-perth-perth/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Electrical Bros Perth</h2>
+        <p>Perth, WA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./haytech-electrical-perth/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Haytech Electrical</h2>
+        <p>Perth, WA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./lkp-electrical-australia/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>LKP Electrical</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./melbourne-energy-group-melbourne/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Melbourne Energy Group</h2>
+        <p>Melbourne, Victoria · dead_or_broken</p>
+      </a>
+      <a class="card" href="./sydney-side-electrical-services-sydney/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Sydney Side Electrical Services</h2>
+        <p>Sydney, NSW · junk_subdomain</p>
+      </a>
+      <a class="card" href="./leaney-refrigeration-air-conditioning-au/">
+        <span class="tag">HVAC · AU</span>
+        <h2>Leaney Refrigeration &amp; Air Conditioning</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./flowlink-plumbing-australia/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Flowlink Plumbing</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./jayden-pitman-plumbing-gas-pty-ltd-australia/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Jayden Pitman Plumbing &amp; Gas Pty Ltd</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./linked-group-services-brisbane/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Linked Group Services</h2>
+        <p>Brisbane, QLD · junk_subdomain</p>
+      </a>
+      <a class="card" href="./mayfair-plumbing-adelaide/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Mayfair Plumbing</h2>
+        <p>Adelaide, SA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./perth-prestige-plumbing-perth/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Perth Prestige Plumbing</h2>
+        <p>Perth, WA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./rm-plumber-melbourne/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>RM. Plumber</h2>
+        <p>Melbourne, Victoria · missing</p>
+      </a>
+      <a class="card" href="./wizard-leak-detection-perth/">
+        <span class="tag">PLUMBING · AU</span>
+        <h2>Wizard Leak Detection</h2>
+        <p>Perth, WA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./walkers-caulkers-australia/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Walkers Caulkers Australia</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./a1-qld-possums-tree-care-brisbane/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>A1 QLD Possums Tree Care</h2>
+        <p>Brisbane, QLD · junk_subdomain</p>
+      </a>
+      <a class="card" href="./friendly-tree-services-australia/">
+        <span class="tag">EXTERIOR · AU</span>
+        <h2>Friendly Tree Services</h2>
+        <p>Australia · junk_subdomain</p>
+      </a>
+      <a class="card" href="./corrado-s-auto-repair-calgary/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Corrado&#x27;s Auto Repair</h2>
+        <p>Calgary, Alberta · missing</p>
+      </a>
+      <a class="card" href="./g-mobile-auto-detailing-toronto/">
+        <span class="tag">AUTO · CA</span>
+        <h2>G-Mobile Auto Detailing</h2>
+        <p>Toronto, ON · dead_or_broken</p>
+      </a>
+      <a class="card" href="./great-toronto-oil-change-toronto/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Great Toronto Oil Change</h2>
+        <p>Toronto, Ontario · missing</p>
+      </a>
+      <a class="card" href="./quick-stop-auto-repair-calgary/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Quick Stop Auto Repair</h2>
+        <p>Calgary, Alberta · dead_or_broken</p>
+      </a>
+      <a class="card" href="./toronto-muffler-brake-toronto/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Toronto Muffler &amp; Brake</h2>
+        <p>Toronto, Ontario · missing</p>
+      </a>
+      <a class="card" href="./vancouver-truck-collision-burnaby/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Vancouver Truck Collision</h2>
+        <p>Burnaby, British Columbia · obsolete_non_mobile</p>
+      </a>
+      <a class="card" href="./winnipeg-beach-auto-repairs-winnipeg-beach/">
+        <span class="tag">AUTO · CA</span>
+        <h2>Winnipeg Beach auto repairs</h2>
+        <p>Winnipeg Beach, Manitoba · missing</p>
+      </a>
+      <a class="card" href="./doctor-george-nye-jr-dentist-vancouver/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>Doctor George Nye JR. Dentist</h2>
+        <p>Vancouver, British Columbia · missing</p>
+      </a>
+      <a class="card" href="./image-dental-sw-calgary-calgary/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>Image Dental - SW Calgary</h2>
+        <p>Calgary, Alberta · missing</p>
+      </a>
+      <a class="card" href="./north-calgary-pediatric-dentistry-calgary/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>North Calgary Pediatric Dentistry</h2>
+        <p>Calgary, Alberta · missing</p>
+      </a>
+      <a class="card" href="./tottenham-physiotherapy-rmt-tottenham/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>Tottenham Physiotherapy &amp; RMT</h2>
+        <p>Tottenham, ON · junk_subdomain</p>
+      </a>
+      <a class="card" href="./vancouver-dental-vancouver/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>Vancouver Dental</h2>
+        <p>Vancouver, British Columbia · dead_or_broken</p>
+      </a>
+      <a class="card" href="./vancouver-dental-specialty-clinic-vancouver/">
+        <span class="tag">CLINIC · CA</span>
+        <h2>Vancouver Dental Specialty Clinic</h2>
+        <p>Vancouver, British Columbia · dead_or_broken</p>
+      </a>
+      <a class="card" href="./bentley-plumbing-alberta/">
+        <span class="tag">PLUMBING · CA</span>
+        <h2>Bentley Plumbing Ltd</h2>
+        <p>Alberta · junk_subdomain</p>
+      </a>
+      <a class="card" href="./crowsnest-plumbing-heating-alberta/">
+        <span class="tag">PLUMBING · CA</span>
+        <h2>Crowsnest Plumbing &amp; Heating</h2>
+        <p>Alberta · junk_subdomain</p>
+      </a>
+      <a class="card" href="./go-green-plumbing-ltd-ontario/">
+        <span class="tag">PLUMBING · CA</span>
+        <h2>Go Green Plumbing Ltd</h2>
+        <p>Ontario · junk_subdomain</p>
+      </a>
+      <a class="card" href="./jamar-plumbing-service-ontario/">
+        <span class="tag">PLUMBING · CA</span>
+        <h2>Jamar Plumbing Service</h2>
+        <p>Ontario · junk_subdomain</p>
+      </a>
+      <a class="card" href="./pipes-plumbing-services-ltd-edmonton/">
+        <span class="tag">PLUMBING · CA</span>
+        <h2>Pipes Plumbing Services Ltd</h2>
+        <p>Edmonton, AB · junk_subdomain</p>
+      </a>
+      <a class="card" href="./angus-motors-glasgow/">
+        <span class="tag">AUTO · UK</span>
+        <h2>Angus Motors</h2>
+        <p>Glasgow, Scotland · junk_subdomain</p>
+      </a>
+      <a class="card" href="./mercaid-manchester-oldham/">
+        <span class="tag">AUTO · UK</span>
+        <h2>Mercaid Manchester</h2>
+        <p>Oldham, England · dead_or_broken</p>
+      </a>
+      <a class="card" href="./vinyl-image-wraps-uk/">
+        <span class="tag">AUTO · UK</span>
+        <h2>Vinyl Image Wraps</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./kphysio-bristol/">
+        <span class="tag">CLINIC · UK</span>
+        <h2>KPhysio Neurological Physiotherapy</h2>
+        <p>Bristol, South West · junk_subdomain</p>
+      </a>
+      <a class="card" href="./apc-cleaning-services-uk/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>APC Cleaning Services Ltd</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./pj-fisher-electrical-engineer-yorkshire/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>PJ Fisher Electrical Engineer</h2>
+        <p>Yorkshire · junk_subdomain</p>
+      </a>
+      <a class="card" href="./simon-wareing-electrical-uk/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Simon Wareing Electrical</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./ag-plumbing-heating-bristol/">
+        <span class="tag">PLUMBING · UK</span>
+        <h2>A. G. Plumbing &amp; Heating Ltd</h2>
+        <p>Bristol, South West · junk_subdomain</p>
+      </a>
+      <a class="card" href="./highfield-gas-plumbing-portsmouth/">
+        <span class="tag">PLUMBING · UK</span>
+        <h2>Highfield Gas and Plumbing</h2>
+        <p>Portsmouth, Hampshire · junk_subdomain</p>
+      </a>
+      <a class="card" href="./mark-s-maintenance-united-kingdom/">
+        <span class="tag">PLUMBING · UK</span>
+        <h2>Mark&#x27;s Maintenance</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./bradford-roofing-contractors-bradford/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Bradford Roofing Contractors Ltd</h2>
+        <p>Bradford, West Yorkshire · junk_subdomain</p>
+      </a>
+      <a class="card" href="./bristol-caribbean-roofing-carpentry-ltd-bristol/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Bristol Caribbean Roofing &amp; Carpentry Ltd</h2>
+        <p>Bristol, South West · junk_subdomain</p>
+      </a>
+      <a class="card" href="./cb-maintenance-yorkshire/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>CB Maintenance</h2>
+        <p>Yorkshire · junk_subdomain</p>
+      </a>
+      <a class="card" href="./fibreglass-roof-uk-manchester/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Fibreglass Roof UK</h2>
+        <p>Manchester, Greater Manchester · junk_subdomain</p>
+      </a>
+      <a class="card" href="./gary-coates-roofing-united-kingdom/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Gary Coates Roofing</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./proroof-uk/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>ProRoof UK</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./sb-roofing-property-maintenance-yorkshire/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>SB Roofing &amp; Property Maintenance</h2>
+        <p>Yorkshire · junk_subdomain</p>
+      </a>
+      <a class="card" href="./craig-meldrum-tree-surgery-united-kingdom/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Craig Meldrum Tree Surgery</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./matthew-powell-tree-surgery-uk/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>Matthew Powell Tree Surgery</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./n-e-portlock-tree-surgery-united-kingdom/">
+        <span class="tag">EXTERIOR · UK</span>
+        <h2>N. E. Portlock Tree Surgery</h2>
+        <p>United Kingdom · junk_subdomain</p>
+      </a>
+      <a class="card" href="./atg-auto-repair-mechanic-shop-san-diego/">
+        <span class="tag">AUTO · US</span>
+        <h2>ATG Auto Repair &amp; Mechanic Shop</h2>
+        <p>San Diego, California · missing</p>
+      </a>
+      <a class="card" href="./fts-auto-repair-san-diego/">
+        <span class="tag">AUTO · US</span>
+        <h2>FTS Auto Repair</h2>
+        <p>San Diego, California · obsolete_non_mobile</p>
+      </a>
+      <a class="card" href="./thatgirl-detailing-central-florida/">
+        <span class="tag">AUTO · US</span>
+        <h2>ThatGirl Detailing</h2>
+        <p>Central Florida · junk_subdomain</p>
+      </a>
+      <a class="card" href="./trevino-auto-repair-charlotte/">
+        <span class="tag">AUTO · US</span>
+        <h2>Trevino Auto Repair</h2>
+        <p>Charlotte, NC · junk_subdomain</p>
+      </a>
+      <a class="card" href="./geno-cleaning-services-texas/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Geno Cleaning Services</h2>
+        <p>Texas · junk_subdomain</p>
+      </a>
+      <a class="card" href="./mighty-sam-pressure-washing-texas/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Mighty Sam Pressure Washing</h2>
+        <p>Texas · junk_subdomain</p>
+      </a>
+      <a class="card" href="./e4-electric-inc-vero-beach/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>E-4 Electric Inc.</h2>
+        <p>Vero Beach &amp; Palm Beach, FL · junk_subdomain</p>
+      </a>
+      <a class="card" href="./midtown-handyman-remodeling-ohio/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Midtown Handyman &amp; Remodeling</h2>
+        <p>Ohio · junk_subdomain</p>
+      </a>
+      <a class="card" href="./dcs-heating-and-cooling-llc-texas/">
+        <span class="tag">HVAC · US</span>
+        <h2>DCS Heating and Cooling, LLC.</h2>
+        <p>Texas · junk_subdomain</p>
+      </a>
+      <a class="card" href="./hvac-direct-ohio/">
+        <span class="tag">HVAC · US</span>
+        <h2>HVAC Direct</h2>
+        <p>Ohio · junk_subdomain</p>
+      </a>
+      <a class="card" href="./southern-mechanical-el-paso/">
+        <span class="tag">HVAC · US</span>
+        <h2>Southern Mechanical</h2>
+        <p>El Paso, TX · junk_subdomain</p>
+      </a>
+      <a class="card" href="./azerplumb-atlanta/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Azerplumb</h2>
+        <p>Atlanta, GA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./camco-rooter-plumbing-ca/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Camco Rooter &amp; Plumbing</h2>
+        <p>Long Beach, CA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./just-in-time-plumbing-austin/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Just In Time Plumbing</h2>
+        <p>Austin, TX · junk_subdomain</p>
+      </a>
+      <a class="card" href="./masterson-plumbing-heating-ltd-colorado/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Masterson Plumbing &amp; Heating Ltd</h2>
+        <p>Colorado · junk_subdomain</p>
+      </a>
+      <a class="card" href="./plumb-plumbing-plumber-colorado/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Plumb Plumbing Plumber</h2>
+        <p>Colorado · junk_subdomain</p>
+      </a>
+      <a class="card" href="./rc-barry-wells-and-pumps-ohio/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>R. C. Barry Wells and Pumps</h2>
+        <p>Ohio · junk_subdomain</p>
+      </a>
+      <a class="card" href="./rooter-plus-atlanta/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Rooter Plus</h2>
+        <p>Atlanta, GA · junk_subdomain</p>
+      </a>
+      <a class="card" href="./spartan-plumbing-ohio/">
+        <span class="tag">PLUMBING · US</span>
+        <h2>Spartan Plumbing</h2>
+        <p>Ohio · junk_subdomain</p>
+      </a>
+      <a class="card" href="./american-made-roofing-texas/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>American Made Roofing</h2>
+        <p>Texas · junk_subdomain</p>
+      </a>
+      <a class="card" href="./davis-roofing-charlotte/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Davis Roofing Co</h2>
+        <p>Charlotte, NC · junk_subdomain</p>
+      </a>
+      <a class="card" href="./one-stop-roofing-tennessee/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>One Stop Roofing</h2>
+        <p>Tennessee · junk_subdomain</p>
+      </a>
+      <a class="card" href="./pioneer-roofing-co-phoenix/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Pioneer Roofing Co.</h2>
+        <p>Phoenix, Arizona · obsolete_non_mobile</p>
+      </a>
+      <a class="card" href="./rays-roofing-central-florida/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Rays Roofing</h2>
+        <p>Central Florida · junk_subdomain</p>
+      </a>
+      <a class="card" href="./the-boone-group-roofing-nc/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>The Boone Group Roofing</h2>
+        <p>North Carolina · junk_subdomain</p>
+      </a>
+      <a class="card" href="./royal-tree-services-florida/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Royal Tree Services</h2>
+        <p>Florida · junk_subdomain</p>
+      </a>
+      <a class="card" href="./texas-pride-tree-service-dallas/">
+        <span class="tag">EXTERIOR · US</span>
+        <h2>Texas Pride Tree Service</h2>
+        <p>Dallas, TX · junk_subdomain</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
